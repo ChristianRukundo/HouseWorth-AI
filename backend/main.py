@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from routers import house_router
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 app.include_router(house_router)
